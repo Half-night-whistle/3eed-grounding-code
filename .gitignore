@@ -1,0 +1,99 @@
+# *.ipynb_checkpoints/
+# *.vscode/
+# *.idea/
+# *.pyc
+# venv/
+# build/
+# *.so
+# *.pth
+# *.pkl
+# *.zip
+# *.bin
+# *.pdf
+# *version.py
+# *.npy
+# *.DS_Store
+# *.sbatch
+# *.out
+
+# **__pycache__**
+# **build**
+# **egg-info**
+# output/*
+
+# *.err
+# *.out
+# *.slurm
+# *.ipynb
+
+# tools/update_reminder.txt
+
+# tools/train_random_source_target.py
+# */logs/*
+# my_symlink
+# data
+# tools/ALTest
+
+# ============================
+# 1. 全局屏蔽所有常见大文件和二进制
+# ============================
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.DS_Store
+
+# 深度学习权重与模型
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.h5
+*.npy
+*.bin
+*.safetensors
+*.msgpack
+*.model
+*.onnx
+*.ot
+*.mlpackage
+*.mlmodel
+
+# 图片和视频 (这次补全了！)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.mp4
+*.avi
+*.mov
+
+# Tensorboard 日志
+*.tfevents*
+
+# ============================
+# 2. 屏蔽整个输出和数据目录
+# ============================
+output/
+*.log
+wandb/
+data/
+3eed_dataset/
+
+# ============================
+# 3. 屏蔽工具库中的大模型/无关文件夹
+# ============================
+tools/bert-base-uncased/
+tools/sam3/
+tools/PixelLM/
+tools/RexSeek/
+tools/GroundingDINO/
+# 如果这个文件夹里全是图，也屏蔽掉
+tools/text_2d_groundingDINO/
+
+# ============================
+# 4. VS Code 配置
+# ============================
+.vscode/
